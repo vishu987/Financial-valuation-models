@@ -2,7 +2,6 @@
 A collection of financial valuation models—including DCF, comparable company analysis, built for corporate finance and equity research.
 
 
-[github_portfolio_readme.md](https://github.com/user-attachments/files/36329750/github_portfolio_readme.md)
 # Financial Modelling & Valuation Portfolio (NSE Listed Companies)
 
 A portfolio of institutional-grade, dynamic **3-Statement Financial Models and Discounted Cash Flow (DCF) Valuations** built in Microsoft Excel for major NSE-listed Indian companies. Each workbook is structured with audited consolidated historicals (**FY22–FY26**) linked to a 5-year forecast (**FY27E–FY31E**), automated balance sheet checks, and interactive sensitivity analysis.
